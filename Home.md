@@ -1,0 +1,2 @@
+Welcome to the stunning-octo-system wiki!
+If a laser beam is projected in a certain way through a magnetic field it takes on the propities of the content within the field, so if there is plasma and the laser passes through this process it leaves as a continuous plasma laser beam, apply principle of the above to create a nuclear beam or a ammonium nitrate and petroleum reaction ( sky's the limit or the minds ability to turn thought into reality
